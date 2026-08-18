@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T02:33:33Z",
+  "_captured_run_id": "r_e35daa99490443159069c0651427fa9f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Function Score_Python stored to work.fcmp.pyfuncs.",
+    "NOTE: Wrote work._excelexport (10 rows, 14 columns).",
+    "NOTE: Wrote work.hmeq_scored (10 rows, 15 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 15 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

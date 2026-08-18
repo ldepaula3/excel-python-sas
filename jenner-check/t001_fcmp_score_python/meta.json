@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_fcmp_score_python",
+  "source_file": "final_sas.sas",
+  "source_blob_sha": "7a68b0f7c9bf9270ea027c2c5d744c4bf05e4d17",
+  "source_commit": "3a31f67e8c27fbc0228813503fad2847a7737279",
+  "notes": "final_sas.sas defines a PROC FCMP function (Score_Python) that calls out to script.py via declare object py(python), then scores work._excelexport in a DATA step. Kept the FCMP function signature/body and the DATA step scoring pattern exactly as written; substituted the hardcoded Windows path C:\\assets\\script.py for a relative ./script.py, and populated work._excelexport with 10 real rows sampled from the repo's own Risk Dataset.xlsx (the standard public HMEQ dataset) in place of the Excel add-in export. Jenner parses and runs the FCMP/python-object construct without error; scored_bad returns missing since no live Python interpreter is reachable from a hosted run (expected — see t002 for a SAS-native scoring stand-in that returns computed values)."
+}

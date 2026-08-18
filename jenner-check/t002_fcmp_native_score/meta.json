@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_fcmp_native_score",
+  "source_file": "final_sas.sas",
+  "source_blob_sha": "7a68b0f7c9bf9270ea027c2c5d744c4bf05e4d17",
+  "source_commit": "3a31f67e8c27fbc0228813503fad2847a7737279",
+  "notes": "Same FCMP-function-called-from-a-DATA-step shape as final_sas.sas and the same 10-row Risk Dataset.xlsx (HMEQ) sample as t001, with a small SAS-native delinquency rule (DELINQ>0 or DEROG>0 or DEBTINC>40) substituted for the sklearn model normally reached through script.py's score_predictions(), since a live Python interpreter isn't reachable from a hosted run. This bundle actually returns computed 0/1 values (t001 returns missing for the same reason the Python callout can't execute) and adds a PROC FREQ crosstab of bad*scored_bad so the DATA step's output can be checked end-to-end."
+}
